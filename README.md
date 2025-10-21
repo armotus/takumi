@@ -1,10 +1,10 @@
 
-# Takumi (735): Minimalist Constructed Language (Conlang)
+# Takumi (735): Minimalist Constructed Language
 
 | **Title** | Takumi (735) |
 | :--- | :--- |
 | **Designer** | Armotus |
-| **Classification** | Minimalist Constructed Language (Conlang) |
+| **Classification** | Minimalist Constructed Language |
 | **Current Version** | 0.0.1 |
 
 ---
