@@ -1,0 +1,29 @@
+{
+  "name": "takumi-735",
+  "version": "0.0.1",
+  "description": "Minimalist Constructed Language (Conlang)",
+  "main": "README.md",
+  "keywords": [
+    "language",
+    "minimalist",
+    "constructed",
+    "communication",
+    "artificial",
+    "planned",
+    "conlang",
+    "takumi",
+    "735",
+  ],
+  "author": {
+    "name": "Armotus"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/armotus/takumi-735.git"
+  },
+  "bugs": {
+    "url": "https://github.com/armotus/takumi-735/issues"
+  },
+  "homepage": "https://github.com/armotus/takumi-735#readme"
+}
