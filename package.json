@@ -1,8 +1,11 @@
 {
   "name": "takumi-735",
   "version": "0.0.1",
-  "description": "Minimalist Constructed Language",
+  "description": "Minimalist Constructed Language (Conlang)",
   "main": "README.md",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
   "keywords": [
     "language",
     "minimalist",
@@ -12,7 +15,7 @@
     "planned",
     "conlang",
     "takumi",
-    "735",
+    "735"
   ],
   "author": {
     "name": "Armotus"
