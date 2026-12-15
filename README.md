@@ -1,32 +1,95 @@
+# Takumi (735) — Grammar, $3 \times 3$ Matrix, Syllabic Hierarchy, and Numeral System
 
-# Takumi (735): Minimalist Constructed Language
-
-| **Title** | Takumi (735) |
-| :--- | :--- |
-| **Designer** | Armotus |
-| **Classification** | Minimalist Constructed Language |
-| **Current Version** | 0.0.1 |
+**Author:** Armotus  
+**Version:** Draft of linguistic and mathematical architecture  
+**Repository:** https://github.com/armotus/takumi-735
 
 ---
 
-## Description: Design Principles of Takumi (735)
+## 1. Phonology and Base Matrix ($3 \times 3$)
 
-Takumi (735) is a **minimalist constructed language (Conlang)** defined by the following design architecture:
+Takumi (735) uses exactly **6 phonemes** (3 consonants: `k, m, t`; 3 vowels: `a, i, u`) combined in a strict **CV** (Consonant-Vowel) structure, generating **9 fundamental monosyllables** indexed from `1` to `9`.
 
-### 1. Linguistic Foundation
+Arranged in a $3 \times 3$ matrix, geometric position defines grammatical function:
 
-* **Minimal Phonology (6 Phonemes):** The sound inventory is restricted to only **6 phonemes** for maximum accessibility: 3 consonants (k, m, p) and 3 vowels (a, i, u).
-* **Extreme Lexicon (9 Monosyllables):** The core vocabulary consists of exactly **9 monosyllabic roots**.
-* **Core Phonotactics:** These 9 roots are generated from a strict **CV** (Consonant-Vowel) structure: **ka, ki, ku, ma, mi, mu, ta, ti, tu**.
-* **Fundamental Pronouns:** Three of the nine roots serve as essential singular pronouns: **mi** (I), **ku** (you), and **ta** (he/she/it).
+| | **`-a`** | **`-i`** | **`-u`** |
+| :--- | :--- | :--- | :--- |
+| **`k-`** | **`ka` (1)** — Numerical operator | **`ki` (2)** — Present | **`ku` (3)** — You |
+| **`m-`** | **`ma` (4)** — Past | **`mi` (5)** — I *(center)* | **`mu` (6)** — No *(negation)* |
+| **`t-`** | **`ta` (7)** — He / She / It | **`ti` (8)** — Yes *(affirmation)* | **`tu` (9)** — Future |
 
-### 2. Computational and Numerical Coherence
+*   **The center (`mi` = 5):** Represents the speaker (*I*), the center of reference from which the universe is observed and ordered.
+*   **The main diagonal (`ku - mi - ta` = `3 - 5 - 7`):** Groups the three personal pronouns. Read from bottom to top (`7 - 5 - 3`) it forms the name of the language: **ta-ku-mi (735)**.
+*   **Punctuation and formatting:** The digit **`0`** (and its continuous repetitions) encodes spaces, pauses, and structural punctuation marks.
 
-* **Base Numerical Indexing:** Each of the 9 monosyllables is numerically indexed from **1 to 9**, following its alphabetical order.
-* **Unique Text Encoding:** The language operates as a coding system: **any text in Takumi is represented as a single natural number**. Punctuation and formatting (space, dot, newline, double newline, comma, colon) are encoded by the **continuous count of the digit 0** (zero).
-* **Encoded Identity:** The project number, **735**, is a direct, programmatic reading of the name: **ta=7, ku=3, mi=5**.
+---
 
-### 3. Etymology and Status
+## 2. Morphological Hierarchy by Syllable Length
 
-* **Linguistic Metadata:** The name **Takumi** (derived from ta-ku-mi) encapsulates its core purpose: **communication, community, and interaction**.
-* **Project Status:** Currently in development, distributed under the **MIT License**.
+To avoid any ambiguity between system operators and general vocabulary, words are strictly organized according to their syllable count:
+
+1.  **1-syllable words ($9^1 = 9$) — Grammatical Core:**  
+    The 9 base roots (`ka..tu`): pronouns, polarity, tenses, and natural number prefix.
+2.  **2-syllable words ($9^2 = 81$) — Operators and Special Functions:**  
+    *   **9 duplicated words (repeated syllables):** Master modes / high-level escapes (e.g., `kaka` for complex numbers, `kiki` for special symbols).
+    *   **72 distinct combinations:** Logical connectives, prepositions, quantifiers, and interrogatives.
+3.  **Words of 3 or more syllables ($9^3 = 729$, $9^4 = 6,561$) — General Lexicon:**  
+    Nouns, verbs, and qualities (e.g., `ta-ku-mi`).
+
+---
+
+## 3. Strict Syntax: `S - [Mode] - V - [Tense] - O - [Optional closure]`
+
+The mandatory sentence order is **SVO** (Subject – Verb – Object). **Polarity** and **tense** particles function as **mandatory syntactic separators** between clause blocks, while final closure is **optional**:
+
+$$\text{[Subject]} \longrightarrow \mathbf{\text{[Mode: ti / mu]}} \longrightarrow \text{[Verb]} \longrightarrow \mathbf{\text{[Tense: ma / ki / tu]}} \longrightarrow \text{[Object]} \longrightarrow \mathbf{\text{[Optional closure: ti / mu]}} \longrightarrow \text{0}$$
+
+### A. Pronoun Triad (`ku`, `mi`, `ta`)
+*   `mi` (5): **I**
+*   `ku` (3): **You**
+*   `ta` (7): **He / She / It**
+
+### B. Mode / Polarity Particles (Mandatory Subject $\leftrightarrow$ Verb separator)
+*   `ti` (8): **Yes** (affirms the action and marks the start of the verb).
+*   `mu` (6): **No** (negates the action and marks the start of the verb).
+
+### C. Tense Particles (Mandatory Verb $\leftrightarrow$ Object separator)
+*   `ma` (4): **Past**
+*   `ki` (2): **Present**
+*   `tu` (9): **Future**
+
+### D. Sentence Closure Markers (Optional, before `0`)
+Placed immediately after the Object and before the end-of-sentence delimiter (`0`), they distinguish intonation both in text and out loud without ambiguity:
+*   *(No particle)* $\rightarrow$ Standard declarative sentence (**`.`**).
+*   **`ti` (8)** $\rightarrow$ Exclamation (**`!`**).
+*   **`mu` (6)** $\rightarrow$ Question (**`?`**).
+
+---
+
+## 4. Numeral System and Master Operators (`ka`, `kaka`, `kiki`)
+
+### A. Natural Numbers in Base 9 (`ka`)
+*   **Prefix:** **`ka`** (`1`)
+*   **Operation:** Indicates that the following sequence represents a **natural number in Base 9**, directly using the indices of the 9 syllables (`1` to `9`) as positional digits.
+
+### B. Complex Numbers in Base 5 (`kaka`)
+*   **Prefix:** **`kaka`** (`11`)
+*   **Operation:** Indicates that the following sequence represents a **complex number in Base 5** (with sign, decimal comma, exponent, and imaginary unit), distributing the 9 available digits into a structure of **`5 values + 4 operators = 9`**:
+
+| Digit (`1–9`) | Role in `kaka` mode (Complex Base 5) | Meaning / Function |
+| :---: | :--- | :--- |
+| **`1`** | Base 5 Digit | Value **`0`** |
+| **`2`** | Base 5 Digit | Value **`1`** |
+| **`3`** | Base 5 Digit | Value **`2`** |
+| **`4`** | Base 5 Digit | Value **`3`** |
+| **`5`** | Base 5 Digit | Value **`4`** |
+| **`6`** | Operator 1 | **Negative (`-`)** *(positive by default)* |
+| **`7`** | Operator 2 | **Decimal comma (`,`)** |
+| **`8`** | Operator 3 | **Exponent** ($\times 5^n$) |
+| **`9`** | Operator 4 | **Imaginary unit (`i`)** |
+
+### C. Symbols and Special Characters (`kiki`)
+*   **Prefix:** **`kiki`** (`22`)
+*   **Operation:** Activates escape mode for technical, mathematical, or programming characters (`<`, `>`, `{`, `}`, `[`, `]`, `\`, `|`, `@`, `#`, `$`, `%`, `^`, `&`, etc.), encoded via following numeric sequences without altering the base phonetic alphabet.
+
+*   **Mode closure:** In all master operators, the digit **`0`** delimits the end of the special block and returns flow to normal language.
